@@ -1,0 +1,152 @@
+/* ================= GENERAL STYLING ================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0d0d;
+    color: white;
+    font-family: Arial;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111;
+    padding: 15px 40px;
+    border-bottom: 2px solid #e50914;
+}
+
+.logo h1 {
+    color: #e50914;
+    margin: 0;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #e50914;
+    border-bottom: 2px solid #e50914;
+    border-size: 14px;
+}
+
+/* ================= WELCOME SECTION ================= */
+
+.welcome {
+    text-align: center;
+    padding: 40px;
+    background-color: #1a1a1a;
+}
+
+.welcome h2 {
+    color: #e50914;
+}
+
+/* ================= TALK OF THE WEEK ================= */
+
+.talk {
+    padding: 40px;
+}
+
+.talk h2 {
+    color: #e50914;
+    margin-bottom: 20px;
+}
+
+.movie-section {
+    display: flex;
+    padding: 50px;
+}
+
+.poster img {
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(229, 9, 20, 0.6);
+}
+
+.movie-info {
+    max-width: 600px;
+    margin: 50px;
+}
+
+.movie-info h1 {
+    font-size: 40px;
+    color: #e50914;
+    margin-bottom: 10px;
+}
+
+.movie-info p {
+    line-height: 1.6;
+}
+
+/* ================= TRAILER BUTTON ================= */
+
+.trailer-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #e50914;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.trailer-btn:hover {
+    background-color: white;
+    color: #e50914;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background-color: #111;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #e50914;
+}
+
+/* ================= GENRES PAGE ================= */
+
+.genre-block {
+    padding: 40px;
+    border-bottom: 1px solid #333;
+}
+
+.genre-block h2 {
+    color: #e50914;
+}
+
+.genre-block p {
+    max-width: 700px;
+    line-height: 1.6;
+}
+
+/* ================= FEEDBACK FORM ================= */
+
+.form-container {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, select, textarea {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
